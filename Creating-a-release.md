@@ -7,4 +7,4 @@ The steps necessary to create a release are simple:
 * Run `make distribution` and rename `CaGe-dist.zip` to `CaGe.zip`
 * Copy these two archives to the website and update the changelog
 
-At the moment there is no automation for the first steps as there was when we were using Subversion. See #4  for more details.
+At the moment there is no automation for the first steps as there was when we were using Subversion. See [#4](https://github.com/CaGe-graph/CaGe/issues/4)  for more details.
